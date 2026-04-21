@@ -1,3 +1,17 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* 汇文明朝体字体引入 */
+@font-face {
+  font-family: 'HuiWenMingChao';
+  src: url('/fonts/huiwen-mingchao/HuiWenMingChao.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 主标题字体类 */
+.font-huiwen-mingchao {
+  font-family: 'HuiWenMingChao', sans-serif;
+}

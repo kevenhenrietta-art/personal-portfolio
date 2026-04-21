@@ -95,7 +95,7 @@ export const learningData: LearningData = {
       title: "课堂学习 / 班级研讨",
       description:
         "在系统课程学习之外，也持续参与课堂研讨与同学交流，强化复杂问题分析、跨背景协作与结构化表达能力。",
-      image: "/images/learning/class-activity.jpg",
+      image: "/images/learning/class.jpg",
       category: "class"
     },
     {
@@ -111,7 +111,7 @@ export const learningData: LearningData = {
       title: "名人分享 / 企业家演讲",
       description:
         "通过参与企业家与行业嘉宾分享活动，持续获取对产品创新、组织发展与行业趋势的外部视角，保持对前沿变化的敏感度。",
-      image: "/images/learning/guest-sharing.jpg",
+      image: "/images/learning/guest-sharing.png",
       category: "sharing"
     }
   ]
